@@ -1,0 +1,6 @@
+Name=input()
+score=int(input())
+department=input()
+print(Name)
+print(score/10,"/10")
+print(department)
